@@ -2,7 +2,7 @@
 
 [🇬🇧 English](../README.md)
 
-Nereden geldiği belli olmayan bir ses soğuk durur. Masanıza ya da kasanıza küçük bir ekran koyun, bir karakterin birkaç klibini ekleyin, asistanınızın tepki veren bir yüzü olsun.
+Yapay zekâ asistanı konuşurken ya da çalışırken küçük ekranda kendi kliplerinizi oynatır.
 
 > 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye
 > dönüştürüyorum.

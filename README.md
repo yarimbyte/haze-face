@@ -2,7 +2,7 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-A voice coming out of nowhere feels cold. Put a small screen on your desk or in your PC case, add a few clips of a character, and your assistant has a face that reacts.
+Plays your own clips on a small screen while an AI assistant talks or works.
 
 > 🚧 **In progress: there is no code here yet.** A first version runs in my own home; I am turning it into something you
 > can install.
