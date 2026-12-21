@@ -22,6 +22,11 @@ talking   ->  talking.mp4
 working   ->  working.mp4
 ```
 
+This is our own assistant today, on the screen of a computer case. The character is made with AI and is not part of
+this project.
+
+<img src="docs/images/case-screen.jpg" width="320" alt="A computer case at night with a tall front screen that shows the assistant as a person in a blue uniform">
+
 ## How it will behave
 
 - You choose the screen and bring your own clips.

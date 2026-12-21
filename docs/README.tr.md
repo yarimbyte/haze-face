@@ -22,6 +22,10 @@ konuşuyor  ->  konusuyor.mp4
 çalışıyor  ->  calisiyor.mp4
 ```
 
+Bugün kendi asistanımız, bilgisayar kasasının ekranında. Karakter yapay zekâ ile üretildi ve projenin parçası değil.
+
+<img src="images/case-screen.jpg" width="320" alt="Gece bir bilgisayar kasası: uzun ön ekranında asistan mavi üniformalı bir karakter olarak duruyor">
+
 ## Nasıl davranacak
 
 - Ekranı siz seçer, klipleri siz verirsiniz.
