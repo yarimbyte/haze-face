@@ -2,8 +2,6 @@
 
 [🇬🇧 English](../README.md)
 
-**Yapay zekâ asistanınıza yüz verir: o konuşur ve çalışırken küçük ekranda kendi kliplerinizi oynatır.**
-
 Nereden geldiği belli olmayan bir ses soğuk durur. Masanıza ya da kasanıza küçük bir ekran koyun, bir karakterin birkaç klibini ekleyin, asistanınızın tepki veren bir yüzü olsun.
 
 > 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye
